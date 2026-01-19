@@ -1,0 +1,18 @@
+[
+  {
+    "Version": "v1.0.0",
+    "Time": "Today 13:38",
+    "Changes": [
+      { "Text": "+ Added sUNC Support", "Type": "Add" },
+      { "Text": "+ Improved Execution Speed", "Type": "Add" },
+      { "Text": "- Fixed Dex Explorer Crash", "Type": "Remove" }
+    ]
+  },
+  {
+    "Version": "v1.0.1",
+    "Time": "Yesterday 12:45",
+    "Changes": [
+      { "Text": "+ Initial Release", "Type": "Add" }
+    ]
+  }
+]
